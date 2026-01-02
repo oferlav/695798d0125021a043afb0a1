@@ -1,7 +1,5 @@
-// ⚠️ WARNING: This is a Railway project URL, not a service URL.
-// The service needs to be deployed first to get a real API URL.
-// After deployment, update this with your actual Railway service URL.
-// You can find it in Railway dashboard under your service's Settings > Domains
+// API Configuration
+// Update this URL with your actual Railway service URL after deployment
 const CONFIG = {
-    API_URL: "https://railway.app/project/d3ab7c25-d268-4b68-a271-5cd6dcec3ec1"
+    API_URL: "https://webapi695798d0125021a043afb0a1-production.up.railway.app"
 };
